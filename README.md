@@ -1,10 +1,12 @@
-# 3D Printing Template — Impresión 3D
+# 3D Printing Template
 
-Plantilla web para un negocio de impresión 3D, desarrollada como proyecto
-de práctica personal con el objetivo de mejorar mis conocimientos en
-Angular, desarrollo frontend y diseño web.
+Plantilla web para un negocio de impresión 3D, desarrollada como parte de una serie de proyectos de práctica con el objetivo de aprender y mejorar mis habilidades en Angular, desarrollo frontend y diseño web.
 
 Este proyecto tiene fines exclusivamente educativos y de experimentación.
+
+## Demostración
+
+[Ver proyecto en línea](https://claudiotilbe.github.io/3d-printing-template-practice/)
 
 ## Tecnologías utilizadas
 
@@ -13,9 +15,14 @@ Este proyecto tiene fines exclusivamente educativos y de experimentación.
 - HTML5
 - SCSS
 
+## Requisitos previos
+
+- Node.js 24
+- npm
+
 ## Instalación y ejecución
 
-Instalar las dependencias del proyecto:
+Instalar las dependencias:
 
 ```bash
 npm install
@@ -24,17 +31,7 @@ npm install
 Iniciar el servidor de desarrollo:
 
 ```bash
-ng serve
+npm start
 ```
 
-Abrir el navegador y acceder a `http://localhost:4200/`.
-
-## Compilación
-
-Para generar una compilación de producción, ejecutar:
-
-```bash
-ng build
-```
-
-Los archivos generados se almacenarán en el directorio `dist/`.
+Acceder a `http://localhost:4200/`.
