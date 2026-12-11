@@ -1,0 +1,93 @@
+
+<section class="faq-section" id="faq">
+  <div class="container">
+
+    <div class="faq-grid">
+
+      <div class="faq-intro">
+
+        <div
+          class="section-label"
+          appReveal="up"
+          [revealOnScroll]="true"
+        >
+          <span class="label-line"></span>
+          PREGUNTAS FRECUENTES
+        </div>
+
+        <h2
+          appReveal="left"
+          [revealOnScroll]="true"
+          [revealDelay]="0.1"
+        >
+          ¿Tenés
+          <span>alguna duda?</span>
+        </h2>
+
+        <p
+          appReveal="left"
+          [revealOnScroll]="true"
+          [revealDelay]="0.2"
+        >
+          Reunimos algunas de las consultas más habituales
+          sobre nuestros servicios y el proceso de impresión 3D.
+        </p>
+
+        <div
+          class="faq-contact"
+          appReveal="up"
+          [revealOnScroll]="true"
+          [revealDelay]="0.3"
+        >
+          <span>¿No encontraste tu respuesta?</span>
+          <a href="#contacto">
+            Contactanos
+            <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="faq-list">
+
+        @for (item of questions; track item.question; let i = $index) {
+          <article
+            class="faq-item"
+            [class.active]="activeIndex === i"
+            appReveal="right"
+            [revealOnScroll]="true"
+            [revealDelay]="i * 0.1"
+          >
+
+            <button
+              class="faq-question"
+              type="button"
+              [attr.aria-expanded]="activeIndex === i"
+              (click)="toggleQuestion(i)"
+            >
+              <span class="question-number">
+                0{{ i + 1 }}
+              </span>
+
+              <span class="question-text">
+                {{ item.question }}
+              </span>
+
+              <span class="question-icon">
+                {{ activeIndex === i ? '−' : '+' }}
+              </span>
+            </button>
+
+            <div class="faq-answer" [class.visible]="activeIndex === i">
+              <p>{{ item.answer }}</p>
+            </div>
+
+          </article>
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

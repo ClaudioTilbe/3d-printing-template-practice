@@ -1,0 +1,11 @@
+
+import { Component } from '@angular/core';
+import { RevealDirective } from '../../shared/directives/reveal';
+
+@Component({
+  selector: 'app-hero',
+  imports: [RevealDirective],
+  templateUrl: './hero.html',
+  styleUrl: './hero.scss'
+})
+export class Hero {}

@@ -1,0 +1,57 @@
+<header class="navbar">
+
+  <div class="navbar-container">
+
+    <!-- Logo -->
+    <a href="#inicio" class="logo" (click)="closeMenu()">
+      FORM<span>3D</span>
+      <div class="logo-dot"></div>
+    </a>
+
+    <!-- Navegación -->
+    <nav class="nav-links" [class.active]="menuOpen">
+
+      <a href="#inicio" (click)="closeMenu()">Inicio</a>
+
+      <a href="#servicios" (click)="closeMenu()">Servicios</a>
+
+      <a href="#proceso" (click)="closeMenu()">Proceso</a>
+
+      <a href="#materiales" (click)="closeMenu()">Materiales</a>
+
+      <a href="#nosotros" (click)="closeMenu()">Nosotros</a>
+
+      <a href="#faq" (click)="closeMenu()">Preguntas frecuentes</a>
+
+      <a href="#contacto" (click)="closeMenu()">Contacto</a>
+
+    </nav>
+
+    <!-- Botón de contacto -->
+    <a href="#contacto" class="navbar-cta" (click)="closeMenu()">
+
+      Solicitar presupuesto
+
+      <img
+        src="/images/icons/icono-presupuesto.webp"
+        alt=""
+        class="cta-icon"
+      />
+
+    </a>
+
+    <!-- Botón menú móvil -->
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Abrir o cerrar menú"
+      [attr.aria-expanded]="menuOpen"
+      (click)="toggleMenu()"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+
+</header>
